@@ -11,6 +11,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "es.ivanr.fuentesmadrid",
-    "sha256_cert_fingerprints": ["C8:DD:A0:75:50:BD:35:1F:59:EE:91:DC:2A:8A:E5:71:04:C0:BC:AA:DE:DE:F6:D0:5D:29:F0:D3:76:54:07:26"]
+    "sha256_cert_fingerprints": [
+      "C8:DD:A0:75:50:BD:35:1F:59:EE:91:DC:2A:8A:E5:71:04:C0:BC:AA:DE:DE:F6:D0:5D:29:F0:D3:76:54:07:26",
+      "9C:57:BA:8B:00:89:1A:A1:45:52:21:CA:3A:C4:66:6F:41:1F:4F:7C:83:31:D9:39:C7:27:36:20:8A:B5:9C:7F"
+    ]
   }
 }]
